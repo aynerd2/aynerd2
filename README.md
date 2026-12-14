@@ -8,11 +8,11 @@ AI Engineer · LLM Applications, RAG &amp; Computer Vision
 Full-Stack Mobile Developer
 </h3>
 
-<p align="center">
-I build mobile applications and the full systems behind them — from interface to backend to deployment with additional depth in AI/ML, security, and immersive technology.
+<p align="left">
+I build mobile applications and the full systems behind them - from interface to backend to deployment with additional depth in AI/ML, security, and immersive technology.
 </p>
 
-<p align="center">
+<p align="left">
 Lately my focus is AI engineering: grounded LLM assistants (RAG), speech-to-text pipelines and on-device vision models, shipped with the evaluation, safety checks and apps around them.
 </p>
 
